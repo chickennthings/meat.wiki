@@ -10,7 +10,7 @@ In this industry, it is important to choose a service provider which is good and
  
  Shopping for meat online is very convenient to allow you to understand how you can compare your order with another supplier in terms of value for money and quality. This consequently allows you to find the supplier who offers you what you are looking for. The major reason why people are getting inclined toward online meat supply is the quality that is being delivered by them. This, however, need not be worried about since most reputable online meat supply uses the latest technology to ensure that the meat gets to you in the perfect condition. Most of the online suppliers also offer a good amount of discount or free deliveries when you purchase above a certain quantity of meat. Therefore if you are having a party you may be able to get a large quantity of meat at a discounted price which may not be possible with the local butchers.
  
-Even the service provider has more variety compared to the local butchers. [fresh meat](https://chickennthings.co.nz/delivery-info/) is the main focus that has to be taken into consideration by the service provider. Through this online medium, only certain service providers have come up with innovative ideas and strategies which are creating great demand in the market.
+Even the service provider has more variety compared to the local butchers. [Fresh meat](https://chickennthings.co.nz/delivery-info/) is the main focus that has to be taken into consideration by the service provider. Through this online medium, only certain service providers have come up with innovative ideas and strategies which are creating great demand in the market.
  
 Conclusion
  
